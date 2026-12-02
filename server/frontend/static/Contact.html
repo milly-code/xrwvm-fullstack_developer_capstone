@@ -1,0 +1,109 @@
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us | Best Cars Dealership</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <style>
+    .contact-layout {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      padding: 20px 40px 40px;
+    }
+    .contact-image {
+      width: 320px;
+      max-width: 100%;
+      align-self: center;
+    }
+    .contact-details {
+      min-width: 300px;
+      font-size: 18px;
+    }
+    .contact-item {
+      margin-bottom: 18px;
+    }
+    .contact-label {
+      display: block;
+      font-weight: bold;
+      color: rgb(97, 64, 128);
+      text-transform: uppercase;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+    .contact-details a {
+      color: darkcyan;
+    }
+    .hours td {
+      padding-right: 24px;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light" style="background-color:darkturquoise; height: 1in;">
+    <div class="container-fluid">
+      <h2 style="padding-right: 5%;">Dealerships</h2>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarText">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" style="font-size: larger;" href="/about">About Us</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" style="font-size: larger;" aria-current="page" href="/contact">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="card" style="width: 80%; margin: auto; margin-top: 5%;">
+    <div class="banner" name="contact-header">
+      <h1 style="margin-top: 20px;">Contact Us</h1>
+      <p style="font-size: 18px; color: #444;">Questions about a car, financing or service? Our team is happy to help.</p>
+    </div>
+
+    <div class="contact-layout">
+      <img class="contact-image" src="/static/contactus.png" alt="Contact us">
+
+      <div class="contact-details">
+        <div class="contact-item">
+          <span class="contact-label">Head office</span>
+          Best Cars Dealership<br>
+          1200 Motor Avenue<br>
+          Detroit, MI 48226
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Sales</span>
+          <a href="tel:+15550123456">(555) 012-3456</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Service &amp; customer care</span>
+          <a href="tel:+15550127890">(555) 012-7890</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Email</span>
+          <a href="mailto:hello@bestcars.example.com">hello@bestcars.example.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-label">Opening hours</span>
+          <table class="hours">
+            <tr><td>Monday &ndash; Friday</td><td>9:00 am &ndash; 7:00 pm</td></tr>
+            <tr><td>Saturday</td><td>10:00 am &ndash; 5:00 pm</td></tr>
+            <tr><td>Sunday</td><td>Closed</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
