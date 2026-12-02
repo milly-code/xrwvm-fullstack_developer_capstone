@@ -1,0 +1,9 @@
+# Keep the image small: no virtualenvs, node_modules or caches.
+# frontend/build, db.sqlite3 and djangoapp/.env must stay included.
+djangoenv/
+**/node_modules/
+**/__pycache__/
+**/*.pyc
+static/
+database/
+djangoapp/microservices/
