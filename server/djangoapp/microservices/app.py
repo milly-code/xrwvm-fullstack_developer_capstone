@@ -1,6 +1,15 @@
+import json
+import os
+
+import nltk
 from flask import Flask
 from nltk.sentiment import SentimentIntensityAnalyzer
-import json
+
+# Let NLTK find the bundled sentiment/vader_lexicon.zip next to this file.
+# NLTK doesn't search the app folder by default, so without this the
+# analyzer fails to start with "Resource 'vader_lexicon' not found".
+nltk.data.path.append(os.path.dirname(os.path.abspath(__file__)))
+
 app = Flask("Sentiment Analyzer")
 
 sia = SentimentIntensityAnalyzer()
